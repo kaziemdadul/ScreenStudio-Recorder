@@ -1,10 +1,10 @@
-﻿<div align="center">
+<div align="center">
 
-# ScreenStudio Recorder
+<img src="./assets/readme-hero.svg" alt="ScreenStudio Recorder — Capture. Create. Share." width="100%" />
 
 **Fast, private Windows screen & window recorder with live on-screen annotations, seekable MP4/WebM export, snipping tools, and 1-click full web page capture.**
 
-[![Latest Release](https://img.shields.io/badge/Release-v1.3.9-2563eb?style=for-the-badge)](https://github.com/kaziemdadul/ScreenStudio-Recorder/releases/tag/v1.3.9)
+[![Latest Release](https://img.shields.io/github/v/release/kaziemdadul/ScreenStudio-Recorder?style=for-the-badge&color=2563eb)](https://github.com/kaziemdadul/ScreenStudio-Recorder/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0ea5e9?style=for-the-badge)](#system-requirements)
 [![Installer Size](https://img.shields.io/badge/Installer-81.9%20MiB%20(85.9%20MB)-1e293b?style=for-the-badge)](#download--checksum)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%7C%20No%20Tracking-16a34a?style=for-the-badge)](#privacy--offline-guarantee)
@@ -28,6 +28,15 @@
 > **Privacy First:** Recordings and screenshots stay on your PC. No account, no cloud uploads, no analytics, and no tracking.
 
 ---
+
+## Everything you need to capture your screen
+
+| Record | Annotate | Capture |
+| :--- | :--- | :--- |
+| **Screen & window recording** | **Live drawing tools** | **Desktop screenshots** |
+| Seekable MP4 / WebM export | Arrows, highlights and step numbers | Full screen or selected area |
+| **Audio mixing** | **Local capture library** | **Full-page web capture** |
+| Microphone and system audio | Open and manage saved captures | Chrome and Edge extension |
 
 ## Live Preview & Screenshots
 
@@ -87,9 +96,7 @@ Expected output hash: `E1AA0ACDCBC53C6AF9C69253833CB09C078F672D94032437D3B4F0BE3
 
 1. **Download:** Grab `ScreenStudio.Recorder.Setup.1.3.9.exe` from the download link above and optionally verify its SHA-256 hash.
 2. **Install:** Double-click the `.exe` installer. You can keep the default folder or choose a custom install directory; Desktop and Start Menu shortcuts are created automatically.
-3. **SmartScreen Notice (Unsigned Installer):** Because this release is not yet signed with a paid EV code-signing certificate, Windows Defender SmartScreen may show **"Windows protected your PC"**:
-   - Click **More info**
-   - Click **Run anyway**
+3. **SmartScreen Notice (Unsigned Installer):** This installer is unsigned and Windows Defender SmartScreen may show **"Windows protected your PC"**. Verify the download source and SHA-256 above before deciding whether to proceed. Do not run an installer you do not trust.
 4. **First Run:** Launch **ScreenStudio Recorder** from your Desktop or Start Menu. The **Record** tab opens with live display/window previews ready to capture.
 
 ---
