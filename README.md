@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/readme-hero.svg?v=3" alt="ScreenStudio Recorder — Capture. Create. Share." width="100%" />
+<img src="./assets/screenstudio-banner-v4.svg" alt="ScreenStudio Recorder — Capture. Create. Share." width="100%" />
 
 **Fast, private Windows screen & window recorder with live on-screen annotations, seekable MP4/WebM export, snipping tools, and 1-click full web page capture.**
 
