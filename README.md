@@ -15,13 +15,17 @@
   <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_ScreenStudio_Recorder_v1.3.9_(Windows_x64)-2563eb?style=for-the-badge" alt="Download ScreenStudio Recorder v1.3.9 for Windows x64" height="44" />
 </a>
 
-<br />
+</div>
 
-**[All Releases](https://github.com/kaziemdadul/ScreenStudio-Recorder/releases)** &nbsp;·&nbsp; **[Install Guide](#installation)** &nbsp;·&nbsp; **[Browser Extension](#browser-extension-setup-full-web-page-capture)** &nbsp;·&nbsp; **[Report a Bug](https://github.com/kaziemdadul/ScreenStudio-Recorder/issues)**
+<p align="center">
+  <strong><a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/releases">All Releases</a></strong> &nbsp;·&nbsp;
+  <strong><a href="#installation">Install Guide</a></strong> &nbsp;·&nbsp;
+  <strong><a href="#browser-extension-setup-full-web-page-capture">Browser Extension</a></strong> &nbsp;·&nbsp;
+  <strong><a href="#updating--uninstalling">Update & Uninstall</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/issues">Report a Bug</a></strong>
+</p>
 
 > **Privacy First:** Recordings and screenshots stay on your PC. No account, no cloud uploads, no analytics, and no tracking.
-
-</div>
 
 ---
 
@@ -35,28 +39,15 @@
 
 <br />
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <strong>Record Tab (Source Preview & Audio Mix)</strong><br /><br />
-      <img src="./assets/screenshot-record.png" alt="ScreenStudio Recorder - Record Tab" />
-    </td>
-    <td width="50%" align="center">
-      <strong>Live Annotation Canvas & Floating Toolbar</strong><br /><br />
-      <img src="./assets/screenshot-toolbar.png" alt="ScreenStudio Recorder - Floating Annotation Toolbar" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <strong>Screenshot & Bundled Extension Setup</strong><br /><br />
-      <img src="./assets/screenshot-screenshot.png" alt="ScreenStudio Recorder - Screenshot Tab" />
-    </td>
-    <td width="50%" align="center">
-      <strong>Recent Captures Library</strong><br /><br />
-      <img src="./assets/screenshot-library.png" alt="ScreenStudio Recorder - Library Tab" />
-    </td>
-  </tr>
-</table>
+| Record Tab (Source Preview & Audio Mix) | Live Annotation Canvas & Floating Toolbar |
+| :---: | :---: |
+| ![ScreenStudio Recorder - Record Tab](./assets/screenshot-record.png) | ![ScreenStudio Recorder - Floating Annotation Toolbar](./assets/screenshot-toolbar.png) |
+| Choose **Entire Screen** or **App Window**, toggle **Mic + System Audio**, and pick **MP4** or **WebM**. | Draw arrows, shapes, step badges (`1, 2, 3`), highlights, and text live — toolbar stays hidden in video. |
+
+| Screenshot & Bundled Extension Setup | Recent Captures Library |
+| :---: | :---: |
+| ![ScreenStudio Recorder - Screenshot Tab](./assets/screenshot-screenshot.png) | ![ScreenStudio Recorder - Library Tab](./assets/screenshot-library.png) |
+| Area snip (`Alt+Shift+A`), Full Screen PNG, Auto Clipboard, and 1-click Chrome/Edge extension loader. | Quickly open, copy PNGs to clipboard, or locate saved MP4 & PNG captures in Explorer. |
 
 ---
 
@@ -100,6 +91,13 @@ Expected output hash: `E1AA0ACDCBC53C6AF9C69253833CB09C078F672D94032437D3B4F0BE3
    - Click **More info**
    - Click **Run anyway**
 4. **First Run:** Launch **ScreenStudio Recorder** from your Desktop or Start Menu. The **Record** tab opens with live display/window previews ready to capture.
+
+---
+
+## Updating & Uninstalling
+
+- **Updating over an existing version:** Run the newer `ScreenStudio.Recorder.Setup.*.exe` installer directly—app files upgrade cleanly while preserving your local preferences (`%APPDATA%\screen-studio-recorder\settings.json`), **Library** capture list, and saved files in `Videos\ScreenStudio` & `Pictures\ScreenStudio`. *(If you installed to a custom directory and moved it, re-click **Screenshot → Open `chrome://extensions`** once to point Chrome to the new `resources\extension` folder.)*
+- **Uninstalling:** Open **Windows Settings → Apps → Installed apps → ScreenStudio Recorder → Uninstall** to remove application binaries and shortcuts; your existing videos and screenshots in `Videos\ScreenStudio` and `Pictures\ScreenStudio` remain untouched on your PC. *(If you loaded the browser extension, remove it separately from `chrome://extensions`.)*
 
 ---
 
