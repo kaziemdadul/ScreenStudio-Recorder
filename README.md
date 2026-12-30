@@ -1,7 +1,10 @@
 <div align="center">
 <img src="./assets/product-hero.svg" width="100%" alt="ScreenStudio Recorder — Capture. Create. Share." />
 <a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/releases/download/v1.3.9/ScreenStudio.Recorder.Setup.1.3.9.exe"><img src="./assets/product-download.svg" width="100%" alt="Download for Windows v1.3.9" /></a>
-<img src="./assets/product-features.svg" width="100%" alt="Screen recording, live annotation, screenshots, privacy, audio and web capture" />
+<p align="center"><a href="#key-features"><img src="./assets/feature-screen-recording.svg" width="49%" alt="screen recording" /></a> <a href="#key-features"><img src="./assets/feature-live-annotation.svg" width="49%" alt="live annotation" /></a></p>
+<p align="center"><a href="#key-features"><img src="./assets/feature-smart-screenshot.svg" width="49%" alt="smart screenshot" /></a> <a href="#privacy--offline-guarantee"><img src="./assets/feature-privacy-first.svg" width="49%" alt="privacy first" /></a></p>
+<p align="center"><a href="#key-features"><img src="./assets/feature-audio-capture.svg" width="49%" alt="audio capture" /></a> <a href="#browser-extension-setup-full-web-page-capture"><img src="./assets/feature-web-capture.svg" width="49%" alt="web capture" /></a></p>
+<p align="center">Designed for creators. Built for privacy.<br/>© 2026 Kazi Emdadul Haque</p>
 
 [All Releases](https://github.com/kaziemdadul/ScreenStudio-Recorder/releases) · [Installation](#installation) · [Report a Bug](https://github.com/kaziemdadul/ScreenStudio-Recorder/issues)
 
