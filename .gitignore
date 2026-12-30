@@ -1,0 +1,12 @@
+# Windows installers & build outputs (hosted in GitHub Releases instead of git)
+*.exe
+*.blockmap
+*.msi
+*.zip
+dist/
+out/
+
+# Dependencies & OS artifacts
+node_modules/
+.DS_Store
+Thumbs.db
