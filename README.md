@@ -1,42 +1,11 @@
 <div align="center">
+<img src="./assets/product-hero.svg" width="100%" alt="ScreenStudio Recorder — Capture. Create. Share." />
+<a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/releases/download/v1.3.9/ScreenStudio.Recorder.Setup.1.3.9.exe"><img src="./assets/product-download.svg" width="100%" alt="Download for Windows v1.3.9" /></a>
+<img src="./assets/product-features.svg" width="100%" alt="Screen recording, live annotation, screenshots, privacy, audio and web capture" />
 
-<img src="./assets/screenstudio-banner-v4.svg" alt="ScreenStudio Recorder — Capture. Create. Share." width="100%" />
-
-**Fast, private Windows screen & window recorder with live on-screen annotations, seekable MP4/WebM export, snipping tools, and 1-click full web page capture.**
-
-[![Latest Release](https://img.shields.io/github/v/release/kaziemdadul/ScreenStudio-Recorder?style=for-the-badge&color=2563eb)](https://github.com/kaziemdadul/ScreenStudio-Recorder/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0ea5e9?style=for-the-badge)](#system-requirements)
-[![Installer Size](https://img.shields.io/badge/Installer-81.9%20MiB%20(85.9%20MB)-1e293b?style=for-the-badge)](#download--checksum)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%7C%20No%20Tracking-16a34a?style=for-the-badge)](#privacy--offline-guarantee)
-
-<br />
-
-<a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/releases/download/v1.3.9/ScreenStudio.Recorder.Setup.1.3.9.exe">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_ScreenStudio_Recorder_v1.3.9_(Windows_x64)-2563eb?style=for-the-badge" alt="Download ScreenStudio Recorder v1.3.9 for Windows x64" height="44" />
-</a>
+[All Releases](https://github.com/kaziemdadul/ScreenStudio-Recorder/releases) · [Installation](#installation) · [Report a Bug](https://github.com/kaziemdadul/ScreenStudio-Recorder/issues)
 
 </div>
-
-<p align="center">
-  <strong><a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/releases">All Releases</a></strong> &nbsp;·&nbsp;
-  <strong><a href="#installation">Install Guide</a></strong> &nbsp;·&nbsp;
-  <strong><a href="#browser-extension-setup-full-web-page-capture">Browser Extension</a></strong> &nbsp;·&nbsp;
-  <strong><a href="#updating--uninstalling">Update & Uninstall</a></strong> &nbsp;·&nbsp;
-  <strong><a href="https://github.com/kaziemdadul/ScreenStudio-Recorder/issues">Report a Bug</a></strong>
-</p>
-
-> **Privacy First:** Recordings and screenshots stay on your PC. No account, no cloud uploads, no analytics, and no tracking.
-
----
-
-## Everything you need to capture your screen
-
-| Record | Annotate | Capture |
-| :--- | :--- | :--- |
-| **Screen & window recording** | **Live drawing tools** | **Desktop screenshots** |
-| Seekable MP4 / WebM export | Arrows, highlights and step numbers | Full screen or selected area |
-| **Audio mixing** | **Local capture library** | **Full-page web capture** |
-| Microphone and system audio | Open and manage saved captures | Chrome and Edge extension |
 
 ## Live Preview & Screenshots
 
